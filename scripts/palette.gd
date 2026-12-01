@@ -1,0 +1,42 @@
+extends RefCounted
+## Paleta única del juego: bosque nocturno azul con luces cálidas (faroles) y bioluminiscencia (hongos).
+
+const SKY_TOP := Color("070b1c")
+const SKY_MID := Color("0f1836")
+const SKY_LOW := Color("1d2e5c")
+const MIST := Color("7f9fd6")
+const MOON := Color("e3ecff")
+const MOUNT_FAR := Color("22335f")
+const MOUNT_NEAR := Color("172448")
+const PINE := Color("111b38")
+const TRUNK := Color("0c142a")
+const ROCK_D := Color("191d33")
+const ROCK := Color("2b3150")
+const ROCK_L := Color("3f4870")
+const ROCK_HL := Color("5a6694")
+const MOSS_D := Color("1d463f")
+const MOSS := Color("3a7556")
+const MOSS_L := Color("79bd68")
+const WOOD_D := Color("2a1c1b")
+const WOOD := Color("553b30")
+const WOOD_L := Color("85604a")
+const THORN := Color("100d1a")
+const THORN_TIP := Color("d8485c")
+const MUSH := Color("3fd6c0")
+const MUSH_L := Color("bafff1")
+const MUSH_D := Color("1b7f80")
+const STEM := Color("a9bbd9")
+const WARM := Color("ffd166")
+const WARM_D := Color("ff8a3d")
+const FLOWER := Color("e58fd8")
+const INK := Color("0a0e1d")
+const BODY := Color("161d38")
+const RIM := Color("3b4c80")
+const WHITE := Color("e9f1ff")
+const TEXT := Color("c9d6f0")
+const DANGER := Color("ff5d6c")
+
+
+## Color "emisivo" (>1) para que el bloom HDR lo haga brillar. Conserva el alfa.
+static func hdr(c: Color, k: float) -> Color:
+	return Color(c.r * k, c.g * k, c.b * k, c.a)
