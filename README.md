@@ -20,7 +20,20 @@ El personaje rebota solo: tú controlas la **inclinación** (dirección) y la **
 - Los **hongos** te lanzan muy alto.
 - Las **ramas** se atraviesan desde abajo.
 
-## Ejecutar
+## Descargar y jugar
+
+En [Releases](https://github.com/Romanxt66/Juego_2D_Godot/releases/latest) tienes los ejecutables listos para jugar:
+
+- **Windows**: descarga `PogoElAscenso-Windows-x64.zip`, descomprime y abre `PogoElAscenso.exe`.
+  Windows puede mostrar un aviso de SmartScreen porque el ejecutable no está firmado: pulsa "Más información" y luego "Ejecutar de todas formas".
+- **Linux**: descarga `PogoElAscenso-Linux-x64.zip`, descomprime y ejecuta:
+
+  ```bash
+  chmod +x PogoElAscenso.x86_64
+  ./PogoElAscenso.x86_64
+  ```
+
+## Ejecutar desde el código
 
 1. Descarga [Godot 4.7](https://godotengine.org/download).
 2. Abre `project.godot` desde el editor, o lanza el juego desde la terminal:
@@ -38,6 +51,15 @@ godot --path .
 - `scripts/fx.gd`: faroles, luces, luciérnagas y partículas.
 - `scripts/hud.gd` y `scripts/pixel_font.gd`: interfaz con una fuente bitmap propia.
 - `scripts/main.gd`: estados de la partida, cámara, puntos de control y récords.
+
+## Exportar los ejecutables
+
+Necesitas tener instaladas las plantillas de exportación de Godot 4.7.2.
+
+```bash
+godot --headless --path . --export-release "Windows" build/windows/PogoElAscenso.exe
+godot --headless --path . --export-release "Linux" build/linux/PogoElAscenso.x86_64
+```
 
 ## Tests
 
